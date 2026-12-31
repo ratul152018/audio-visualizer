@@ -1,0 +1,9 @@
+{
+  "name": "audio-visualizer",
+  "version": "1.0.0",
+  "description": "Audio Visualizer — Real-time PC music visualizer with webcam hand interactivity",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
